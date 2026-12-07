@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-pago-split-d-0-reconciliation-sentin",
+  "name": "Mercado Pago Split & D+0 Reconciliation Sentinel",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Settlement & Multi-Vendor Payouts",
+  "pitch_summary": "Automates the reconciliation of complex multi-vendor splits against variable liquidity profiles (D+0, D+14, D+30) and MDR MDR sliding scales via official Webhooks and API v1 ingestion.",
+  "price_display": "R$ 149,00/mês",
+  "actions": [
+    "ingest_mp_ipn_settlement",
+    "calculate_vendor_net_split",
+    "reconcile_d0_liberation_ledger"
+  ],
+  "sample_payload": {
+    "payment_id": 9876543210,
+    "collector_id": 123456789,
+    "transaction_amount": 1500.0,
+    "net_received_amount": 1445.5,
+    "liberation_schedule": "D+0",
+    "marketplace_fee_percentage": 3.5,
+    "pix_instant_transfer": true
+  },
+  "scopes": [
+    "read:payments",
+    "write:checkout",
+    "read:balance"
+  ],
+  "payment_url": "https://buy.stripe.com/14AdRb53X7Ca9Sk5bZ9N509"
+}
